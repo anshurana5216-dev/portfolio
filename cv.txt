@@ -1,0 +1,72 @@
+Annu Rana
+
+📍 Ghaziabad, India | 📧 anshurana@email.com
+ | 📞 +91-7455911092  
+ | 💼 LinkedIn
+ | 💻 GitHub
+
+Professional Summary
+
+                   ~ Creative and detail-oriented Web Developer with hands-on experience in designing, building, and maintaining responsive websites and web applications. Skilled in front-end and back-end development, UI/UX optimization, and performance enhancement. Passionate about transforming ideas into engaging digital experiences.
+
+Technical Skills
+
+                   ~ Front-End: HTML5, CSS3, JavaScript (ES6+), React.js, Bootstrap, Tailwind CSS
+
+                   ~ Back-End: Node.js
+                   ~ Database: MySQL, MongoDB
+                   ~ Version Control: Git, GitHub
+
+Tools: VS Code, Figma, Postman, Firebase
+
+Other: Responsive Design, REST APIs, SEO Optimization
+
+Professional Experience
+
+                ~Web Developer Intern | ABES ENGINEERING COLLEGE, Ghaziabad
+📅 Jan 2024 – June 2024
+
+Developed responsive websites using HTML, CSS, JavaScript, and React.
+
+Collaborated with UI/UX designers to improve usability and site speed by 30%.
+
+Integrated RESTful APIs for real-time data fetching and updates.
+
+Conducted debugging, testing, and performance optimization for client projects.
+
+Freelance Web Developer | Remote
+📅 July 2024 – Present
+
+Designed and deployed multiple business and portfolio websites using HTML, CSS, JavaScript, and Node.js.
+
+Customized CMS platforms like WordPress for small business clients.
+
+Delivered SEO-friendly and mobile-optimized web pages for enhanced visibility.
+
+Projects
+
+1. Portfolio Website – A personal responsive portfolio showcasing skills, projects, and blogs. (HTML, CSS, JS)
+2. Online Food Order System – A web app for browsing menus and placing orders with real-time cart updates. (HTML, CSS, JS, Node.js, MongoDB)
+3. Blog Management App – A CRUD-based blog system with authentication and admin control. (React, Express, MongoDB)
+
+Education
+
+Bachelor of Technology (B.Tech) in Computer Science Engineering(DATA SCIENCE)
+ABES ENGINEERING COLLEGE , Ghaziabad
+Certifications
+
+Web Development Bootcamp – Udemy
+
+JavaScript and React Fundamentals – freeCodeCamp
+
+Google Fundamentals of Digital Marketing – Google
+
+Soft Skills
+
+Problem Solving | Team Collaboration | Adaptability | Communication | Time Management
+
+Languages
+
+English (Fluent)
+
+Hindi (Native)
